@@ -1,0 +1,8 @@
+{
+  "name": "angular-pwa-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "echo 'Angular project placeholder'",
+    "build": "echo 'Build placeholder'"
+  }
+}
